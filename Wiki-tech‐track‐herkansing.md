@@ -149,6 +149,30 @@ Tech onderzoek naar If/Else binnen Svelte
 Design rationale 
 [Designrationale Tech Track.pdf](https://github.com/user-attachments/files/23760259/Designrationale.Tech.Track.pdf)
 
+## Aanpassingen gemaakt voor herkansing
+
+- Games vs Goals 
+in plaats van de eerdere versie waar de Y-as assists was en X-as goals heb ik nu Y-as goals en X-as games. dit is een stuk duidelijker en goals is de belangrijkste waarde voor een spits dus zo is de visualisatie beter. 
+- verschillende seizoenen
+zoals besproken tijdens de mondeling waren er geen filter opties aanwezig. Nu heb ik de 4 seizoenen waarin haaland in de premier league gespeeld heeft als knoppen boven de visualisatie zodat je verschillende jaren kan vergelijken. 
+- top 10 
+om te zorgen voor minder overlap ben ik van top 20 top scorers naar top 10. 
+- lijnen
+inplaats van alleen positie die aangeeft welke waarde welke speler heeft heb ik nu lijnen toegevoegd om duidelijk de stijgende lijn van haaland er boven uit te laten springen. 
+- hover
+als je nu met je muis over de spelers gaat klapt er een div uit met extra informatie van hun prestaties dit seizoen.
+
+<img width="1694" height="682" alt="image" src="https://github.com/user-attachments/assets/888d85ec-f1e3-41f2-8bda-5d08953458d9" />
+<img width="581" height="472" alt="image" src="https://github.com/user-attachments/assets/8c84a789-5d2e-458d-8201-ce91923239a1" />
+
+verder heb ik meer relevante informatie toegevoegd die het idee ondersteunt dat haaland de beste premier league spits is. 
+aantal goals gescoord sinds dat haaland in de premier league actief is en het percentage wat de topscorer van de club van het totaal aantal goals maakt. 
+
+<img width="558" height="559" alt="image" src="https://github.com/user-attachments/assets/d16aca0f-b581-4d4e-a68e-6808984bf763" />
+<img width="870" height="558" alt="image" src="https://github.com/user-attachments/assets/0814adce-7159-4e18-b05c-ab3990727b14" />
+
+
+
 
 
 
